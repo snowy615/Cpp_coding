@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# CLion / CMake build output
+cmake-build-*/
+
+# Python virtualenv
+venv/
+
+# Compiled binaries (no extension)
+simpson
+trafficLights
+ccc/26S2
+*.out

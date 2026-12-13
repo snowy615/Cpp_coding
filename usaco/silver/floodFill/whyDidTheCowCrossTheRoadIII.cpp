@@ -1,3 +1,9 @@
-//
-// Created by Snow yan on 10/19/26.
-//
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    freopen("countcross.in", "r", stdin);
+    freopen("countcross.out", "w", stdout);
+    int N, K, R;
+
+}
