@@ -14,8 +14,8 @@ int main(){
         cin >> v;
         coin[i] = v;
     }
-    for (int i=0; i<=x; i++){
-        for (int j=0; j<n; j++){
+    for (int j=0; j<n; j++){
+        for (int i=0; i <= x; i++){
             if (i-coin[j] >= 0) dp[i] = (dp[i] + dp[i-coin[j]]) % m;
         }
     }
